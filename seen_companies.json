@@ -27571,7 +27571,23 @@
     "infinilearn": {
       "firstSeen": "2026-12-03T10:57:07.287Z",
       "batch": "Winter 2027"
+    },
+    "posthaven": {
+      "firstSeen": "2026-12-04T17:41:23.201Z",
+      "batch": "Winter 2013"
+    },
+    "reason": {
+      "firstSeen": "2026-12-04T17:41:23.201Z",
+      "batch": "Fall 2026"
+    },
+    "mogura": {
+      "firstSeen": "2026-12-04T17:41:23.201Z",
+      "batch": "Fall 2026"
+    },
+    "championeffect": {
+      "firstSeen": "2026-12-04T17:41:23.201Z",
+      "batch": "Fall 2026"
     }
   },
-  "lastRun": "2026-12-03T10:57:07.287Z"
+  "lastRun": "2026-12-04T17:41:23.201Z"
 }
