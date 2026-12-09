@@ -27615,7 +27615,23 @@
     "jog": {
       "firstSeen": "2026-12-08T21:06:51.116Z",
       "batch": "Winter 2027"
+    },
+    "statular": {
+      "firstSeen": "2026-12-09T23:52:03.943Z",
+      "batch": "Summer 2023"
+    },
+    "parabolic-bio": {
+      "firstSeen": "2026-12-09T23:52:03.943Z",
+      "batch": "Winter 2024"
+    },
+    "avelian-health": {
+      "firstSeen": "2026-12-09T23:52:03.943Z",
+      "batch": "Summer 2025"
+    },
+    "sisyphus-labs": {
+      "firstSeen": "2026-12-09T23:52:03.943Z",
+      "batch": "Winter 2027"
     }
   },
-  "lastRun": "2026-12-08T21:06:51.116Z"
+  "lastRun": "2026-12-09T23:52:03.943Z"
 }
