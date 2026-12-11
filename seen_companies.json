@@ -27631,7 +27631,31 @@
     "sisyphus-labs": {
       "firstSeen": "2026-12-09T23:52:03.943Z",
       "batch": "Winter 2027"
+    },
+    "rupin": {
+      "firstSeen": "2026-12-11T02:17:39.690Z",
+      "batch": "Winter 2021"
+    },
+    "aldro": {
+      "firstSeen": "2026-12-11T02:17:39.690Z",
+      "batch": "Winter 2022"
+    },
+    "substrateco": {
+      "firstSeen": "2026-12-11T02:17:39.690Z",
+      "batch": "Summer 2022"
+    },
+    "saffron-sh": {
+      "firstSeen": "2026-12-11T02:17:39.690Z",
+      "batch": "Summer 2024"
+    },
+    "valkai": {
+      "firstSeen": "2026-12-11T02:17:39.690Z",
+      "batch": "Winter 2025"
+    },
+    "sotto": {
+      "firstSeen": "2026-12-11T02:17:39.690Z",
+      "batch": "Summer 2025"
     }
   },
-  "lastRun": "2026-12-09T23:52:03.943Z"
+  "lastRun": "2026-12-11T02:17:39.690Z"
 }
