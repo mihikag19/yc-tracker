@@ -27655,7 +27655,15 @@
     "sotto": {
       "firstSeen": "2026-12-11T02:17:39.690Z",
       "batch": "Summer 2025"
+    },
+    "intelligence": {
+      "firstSeen": "2026-12-13T00:50:52.007Z",
+      "batch": "Summer 2025"
+    },
+    "before-health": {
+      "firstSeen": "2026-12-13T00:50:52.007Z",
+      "batch": "Winter 2027"
     }
   },
-  "lastRun": "2026-12-12T02:06:22.681Z"
+  "lastRun": "2026-12-13T00:50:52.007Z"
 }
