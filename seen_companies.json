@@ -27663,7 +27663,11 @@
     "before-health": {
       "firstSeen": "2026-12-13T00:50:52.007Z",
       "batch": "Winter 2027"
+    },
+    "edenhq": {
+      "firstSeen": "2026-12-14T00:28:39.728Z",
+      "batch": "Summer 2025"
     }
   },
-  "lastRun": "2026-12-13T00:50:52.007Z"
+  "lastRun": "2026-12-14T00:28:39.728Z"
 }
