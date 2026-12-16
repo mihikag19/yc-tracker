@@ -27671,7 +27671,27 @@
     "sculpta": {
       "firstSeen": "2026-12-15T06:03:34.848Z",
       "batch": "Winter 2027"
+    },
+    "swifai-uem": {
+      "firstSeen": "2026-12-16T19:15:33.749Z",
+      "batch": "Summer 2020"
+    },
+    "flowmingo": {
+      "firstSeen": "2026-12-16T19:15:33.749Z",
+      "batch": "Winter 2021"
+    },
+    "docket-2": {
+      "firstSeen": "2026-12-16T19:15:33.749Z",
+      "batch": "Summer 2023"
+    },
+    "macbox": {
+      "firstSeen": "2026-12-16T19:15:33.749Z",
+      "batch": "Summer 2024"
+    },
+    "jevonian": {
+      "firstSeen": "2026-12-16T19:15:33.749Z",
+      "batch": "Summer 2025"
     }
   },
-  "lastRun": "2026-12-16T04:04:45.868Z"
+  "lastRun": "2026-12-16T19:15:33.749Z"
 }
