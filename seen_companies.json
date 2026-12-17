@@ -27691,7 +27691,15 @@
     "jevonian": {
       "firstSeen": "2026-12-16T19:15:33.749Z",
       "batch": "Summer 2025"
+    },
+    "forfeit": {
+      "firstSeen": "2026-12-17T15:35:45.467Z",
+      "batch": "Winter 2023"
+    },
+    "calmea": {
+      "firstSeen": "2026-12-17T15:35:45.467Z",
+      "batch": "Winter 2027"
     }
   },
-  "lastRun": "2026-12-16T19:15:33.749Z"
+  "lastRun": "2026-12-17T15:35:45.467Z"
 }
