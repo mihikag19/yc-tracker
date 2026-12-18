@@ -27699,7 +27699,19 @@
     "calmea": {
       "firstSeen": "2026-12-17T15:35:45.467Z",
       "batch": "Winter 2027"
+    },
+    "shoparoo-ai": {
+      "firstSeen": "2026-12-18T15:34:21.049Z",
+      "batch": "Summer 2023"
+    },
+    "phase-robotics": {
+      "firstSeen": "2026-12-18T15:34:21.049Z",
+      "batch": "Winter 2027"
+    },
+    "pancake": {
+      "firstSeen": "2026-12-18T15:34:21.049Z",
+      "batch": "Winter 2027"
     }
   },
-  "lastRun": "2026-12-17T15:35:45.467Z"
+  "lastRun": "2026-12-18T15:34:21.049Z"
 }
