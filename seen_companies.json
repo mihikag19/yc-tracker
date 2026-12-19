@@ -27711,7 +27711,19 @@
     "pancake": {
       "firstSeen": "2026-12-18T15:34:21.049Z",
       "batch": "Winter 2027"
+    },
+    "shapescale": {
+      "firstSeen": "2026-12-19T14:51:19.404Z",
+      "batch": "Summer 2015"
+    },
+    "taskhorse": {
+      "firstSeen": "2026-12-19T14:51:19.404Z",
+      "batch": "Winter 2026"
+    },
+    "brookset": {
+      "firstSeen": "2026-12-19T14:51:19.404Z",
+      "batch": "Winter 2027"
     }
   },
-  "lastRun": "2026-12-18T15:34:21.049Z"
+  "lastRun": "2026-12-19T14:51:19.404Z"
 }
