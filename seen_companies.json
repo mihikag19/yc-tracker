@@ -27723,7 +27723,11 @@
     "brookset": {
       "firstSeen": "2026-12-19T14:51:19.404Z",
       "batch": "Winter 2027"
+    },
+    "microsandbox": {
+      "firstSeen": "2026-12-20T15:01:05.990Z",
+      "batch": "Spring 2027"
     }
   },
-  "lastRun": "2026-12-19T14:51:19.404Z"
+  "lastRun": "2026-12-20T15:01:05.990Z"
 }
