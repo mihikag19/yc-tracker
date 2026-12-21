@@ -27727,7 +27727,11 @@
     "microsandbox": {
       "firstSeen": "2026-12-20T15:01:05.990Z",
       "batch": "Spring 2027"
+    },
+    "wye-power": {
+      "firstSeen": "2026-12-21T18:35:34.285Z",
+      "batch": "Summer 2025"
     }
   },
-  "lastRun": "2026-12-20T15:01:05.990Z"
+  "lastRun": "2026-12-21T18:35:34.285Z"
 }
