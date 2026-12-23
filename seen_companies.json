@@ -27735,7 +27735,15 @@
     "groundbox": {
       "firstSeen": "2026-12-22T16:27:47.511Z",
       "batch": "Winter 2022"
+    },
+    "satorus-group": {
+      "firstSeen": "2026-12-23T16:16:02.586Z",
+      "batch": "Winter 2027"
+    },
+    "sesa": {
+      "firstSeen": "2026-12-23T16:16:02.586Z",
+      "batch": "Winter 2027"
     }
   },
-  "lastRun": "2026-12-22T16:27:47.511Z"
+  "lastRun": "2026-12-23T16:16:02.586Z"
 }
