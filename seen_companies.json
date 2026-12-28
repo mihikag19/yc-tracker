@@ -27755,7 +27755,15 @@
     "kaju": {
       "firstSeen": "2026-12-25T16:12:47.982Z",
       "batch": "Summer 2026"
+    },
+    "swarmageddon": {
+      "firstSeen": "2026-12-28T19:43:32.627Z",
+      "batch": "Fall 2026"
+    },
+    "torque": {
+      "firstSeen": "2026-12-28T19:43:32.627Z",
+      "batch": "Winter 2027"
     }
   },
-  "lastRun": "2026-12-27T15:50:25.485Z"
+  "lastRun": "2026-12-28T19:43:32.627Z"
 }
