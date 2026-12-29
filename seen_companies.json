@@ -27763,7 +27763,27 @@
     "torque": {
       "firstSeen": "2026-12-28T19:43:32.627Z",
       "batch": "Winter 2027"
+    },
+    "primary": {
+      "firstSeen": "2026-12-29T16:56:07.964Z",
+      "batch": "Summer 2025"
+    },
+    "general-context": {
+      "firstSeen": "2026-12-29T16:56:07.964Z",
+      "batch": "Summer 2026"
+    },
+    "hexera": {
+      "firstSeen": "2026-12-29T16:56:07.964Z",
+      "batch": "Winter 2027"
+    },
+    "cloudfield": {
+      "firstSeen": "2026-12-29T16:56:07.964Z",
+      "batch": "Winter 2027"
+    },
+    "archean-sciences": {
+      "firstSeen": "2026-12-29T16:56:07.964Z",
+      "batch": "Winter 2027"
     }
   },
-  "lastRun": "2026-12-28T19:43:32.627Z"
+  "lastRun": "2026-12-29T16:56:07.964Z"
 }
